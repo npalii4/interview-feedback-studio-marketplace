@@ -1,0 +1,7 @@
+{
+  "name": "interview-feedback-studio",
+  "version": "0.1.0",
+  "description": "Analyse interview recordings or transcripts and write custom, evidence-based feedback for candidates, hiring managers or mentees.",
+  "author": { "name": "Nadya Pokhyla" },
+  "keywords": ["interview", "recording", "transcript", "feedback", "hiring", "recruiting", "coaching"]
+}
