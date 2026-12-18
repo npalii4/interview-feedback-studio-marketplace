@@ -1,0 +1,17 @@
+{
+  "name": "interview-feedback-studio-marketplace",
+  "owner": { "name": "Nadya Pokhyla" },
+  "metadata": {
+    "description": "Claude plugins for interview analysis and feedback."
+  },
+  "plugins": [
+    {
+      "name": "interview-feedback-studio",
+      "source": "./plugins/interview-feedback-studio",
+      "description": "Analyse interview recordings or transcripts and write custom, evidence-based feedback for candidates, hiring managers or mentees.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "keywords": ["interview", "feedback", "hiring", "recruiting", "coaching"]
+    }
+  ]
+}
